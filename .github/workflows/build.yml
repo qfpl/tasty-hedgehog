@@ -40,7 +40,7 @@ jobs:
 
       - name: Install ghc-${{ matrix.ghc-version }}
         id: setup-haskell
-        uses: haskell-actions/setup@v2.12.1
+        uses: haskell-actions/setup@v2.13.1
         with:
           ghc-version: ${{ matrix.ghc-version }}
 
